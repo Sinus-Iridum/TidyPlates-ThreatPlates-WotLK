@@ -1,0 +1,3 @@
+TidyPlates_ThreatPlates v1.00.000
+
+- Removed the Threat Plates startup welcome message.

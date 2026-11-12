@@ -1,0 +1,29 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/TidyPlates-ThreatPlates-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: Tidy Plates: |cff89F559Threat Plates|r
+## Notes: Revolutionary |cff89F559threat reactive nameplates|r by |cff3079ffSuicidal Katt|r.
+## Notes-zhTW:創新的|cff89F559仇恨響應姓名板|r by|cff3079ffSuicidal Katt|r 漢化by|cff3079ffSamonyoge@狂熱之刃|r。
+## Notes-zhCN:创新的|cff89F559仇恨响应姓名板|r by|cff3079ffSuicidal Katt|r 汉化by|cff3079ff我的航海日志@耐奥祖|r。
+## Author: Suicidal Katt (Kader Backport)
+## RequiredDeps: TidyPlates
+## SavedVariables: ThreatPlatesDB
+## Version: 5.7
+## OptionalDeps: LibSharedMedia-3.0, LibDualSpec-1.0
+## X-Date: 2022-08-07 @ 03:19 PM |cff808080UTC|r
+## X-Fork-Version: 1.00.001
+## X-TidyPlatesThreatPlatesBuild: WotLK 3.3.5a v1.00.001
+## X-Original-Author: Suicidal Katt (Kader Backport)
+## X-Original-Version: 5.7
+## X-Original-Interface: 30300
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+
+Libs\embeds.xml
+Locales\locales.xml
+Core.lua
+Commands.lua
+Functions.lua
+Widgets.xml
+Options.lua
+Styles.xml
